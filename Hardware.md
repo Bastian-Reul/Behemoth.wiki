@@ -1,0 +1,1 @@
+Welche Hardware wird verwendet? Was ist das für ein Chassis? Welchen µC nehmen wir um die Motoren zu steuern. Wie ist der Schaltplan der H-Brücke der Motoren? Alles das, was nicht als Software auf dem Raspberry landet, kommt hierrein.
