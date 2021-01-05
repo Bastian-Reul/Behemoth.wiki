@@ -1,0 +1,39 @@
+Ein Öffentliches Repository auf seinen Rechner klonen:
+![Bilder/a79203d43af671a53bd4e75d7e9adb6e.png](:/f4414482c2fe47c09cfce9b1f4490fa6)
+
+<br>
+Jetzt hat man auf seinem Rechner eine lokale Kopie des aktuellen Projektes. 
+
+<br>
+Dieses Projekt kann jetzt **geforked** werden:
+
+![Bilder/4a5b16bc472c51009753ca3c862a1b95.png](:/cf3eeb810dc04680a5efe2d3064fccc5)
+
+![Bilder/81d9f5c1ec36d34ecb964123f92d15ef.png](:/9ee654e71213415482bcdbd1d3d8593d)
+
+Den Fork bestätigen und angeben, dass man an dem Projekt mitwirken möchte.
+![Bilder/0505b888efc4ba637f3d0e1b2ca95e69.png](:/23d63b05c3254efd996afd700c9f7b38)
+
+<br>
+Änderungen wurden an dem Projekt unternommen
+<br>
+Änderungen Comitten
+
+![Bilder/4626137b451b36d6df4d916a9506f889.png](:/36c7b43de0f041c0a7e1319ba3d3289f)
+
+<br>
+Alle vorgenommenen Commits puschen
+<br>
+
+![Bilder/e4bca7a1a83c615e7d8f6233c3d0c78b.png](:/3dc35c728b364bc29b144d40f870f83b)
+
+<br>
+Auf der eigenen Github Seite kann jetzt ein **Pull Request** erstellt werden, das bedeutet dass man dem orignal Projektersteller vorschlagen kann, die eigenen gemachten Änderungen zu übernehmen:
+
+![Bilder/51f18cc2ed6c1afcbcea585a9c1ae25f.png](:/20661159134646e685afdbf6c8e95be4)
+
+Man kann sich noch überlegen in welchen Branch man mergen will und weitere Kommentare angeben
+
+<br>
+Jetzt kann der Projektersteller die Request Kommentieren oder die Änderungen in sein Projekt übernehmen.
+
