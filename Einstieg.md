@@ -25,7 +25,8 @@ Den Fork bestätigen und angeben, dass man an dem Projekt mitwirken möchte.
 Alle vorgenommenen Commits puschen
 <br>
 
-![](https://ibb.co/w7GXPk7)
+![Bild nicht gefunden](https://i.ibb.co/HCwsbSC/3dc35c728b364bc29b144d40f870f83b.png)
+
 <br>
 Auf der eigenen Github Seite kann jetzt ein **Pull Request** erstellt werden, das bedeutet dass man dem orignal Projektersteller vorschlagen kann, die eigenen gemachten Änderungen zu übernehmen:
 
