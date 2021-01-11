@@ -19,7 +19,7 @@ Den Fork bestätigen und angeben, dass man an dem Projekt mitwirken möchte.
 <br>
 Änderungen Comitten
 
-![Bilder/4626137b451b36d6df4d916a9506f889.png](:/36c7b43de0f041c0a7e1319ba3d3289f)
+![Bild nicht gefunden](https://i.ibb.co/7gtsBLB/36c7b43de0f041c0a7e1319ba3d3289f.png)
 
 <br>
 Alle vorgenommenen Commits puschen
