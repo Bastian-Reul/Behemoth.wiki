@@ -30,7 +30,7 @@ Alle vorgenommenen Commits puschen
 <br>
 Auf der eigenen Github Seite kann jetzt ein **Pull Request** erstellt werden, das bedeutet dass man dem orignal Projektersteller vorschlagen kann, die eigenen gemachten Änderungen zu übernehmen:
 
-![Bilder/51f18cc2ed6c1afcbcea585a9c1ae25f.png](:/20661159134646e685afdbf6c8e95be4)
+![Bild nicht gefunden](https://i.ibb.co/PjRjPhS/20661159134646e685afdbf6c8e95be4.png)
 
 Man kann sich noch überlegen in welchen Branch man mergen will und weitere Kommentare angeben
 
