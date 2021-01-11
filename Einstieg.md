@@ -1,5 +1,5 @@
 Ein Öffentliches Repository auf seinen Rechner klonen:
-![Bilder/a79203d43af671a53bd4e75d7e9adb6e.png](:/f4414482c2fe47c09cfce9b1f4490fa6)
+![Bild nicht gefunden](https://i.ibb.co/hK4VpTP/f4414482c2fe47c09cfce9b1f4490fa6.png)
 
 <br>
 Jetzt hat man auf seinem Rechner eine lokale Kopie des aktuellen Projektes. 
@@ -7,7 +7,7 @@ Jetzt hat man auf seinem Rechner eine lokale Kopie des aktuellen Projektes.
 <br>
 Dieses Projekt kann jetzt **geforked** werden:
 
-![Bilder/4a5b16bc472c51009753ca3c862a1b95.png](:/cf3eeb810dc04680a5efe2d3064fccc5)
+![Bild nicht gefunden](https://i.ibb.co/b7sPRKS/cf3eeb810dc04680a5efe2d3064fccc5.png)
 
 ![Bild nich gefunden](https://i.ibb.co/1R1KpRs/9ee654e71213415482bcdbd1d3d8593d.png)
 
